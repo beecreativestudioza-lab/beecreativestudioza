@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bontle Sithole | Web Designer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: #f7f8fc;
+      color: #1a1a1a;
+    }
+
+    /* HERO */
+    header {
+      background: radial-gradient(circle at top, #111, #000);
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header h1 {
+      font-size: 54px;
+      margin: 0;
+      letter-spacing: -1.5px;
+    }
+
+    header p {
+      font-size: 16px;
+      opacity: 0.85;
+      margin-top: 12px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .tagline {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.6;
+    }
+
+    .cta {
+      margin-top: 30px;
+    }
+
+    .cta button {
+      padding: 12px 22px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      margin: 5px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .primary {
+      background: white;
+      color: black;
+    }
+
+    .primary:hover {
+      transform: scale(1.05);
+    }
+
+    .secondary {
+      background: transparent;
+      color: white;
+      border: 1px solid white;
+    }
+
+    .secondary:hover {
+      background: white;
+      color: black;
+    }
+
+    /* SECTIONS */
+    section {
+      max-width: 1050px;
+      margin: 90px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      letter-spacing: -0.5px;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+    }
+
+    /* CARDS */
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      transition: 0.3s ease;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .card p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* ABOUT */
+    .about {
+      background: white;
+      padding: 35px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      line-height: 1.7;
+      color: #444;
+    }
+
+    /* CONTACT */
+    .contact {
+      text-align: center;
+      background: white;
+      padding: 60px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    .contact button {
+      margin-top: 18px;
+      padding: 14px 24px;
+      background: black;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      transform: scale(1.05);
+      background: #333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 50px;
+      font-size: 13px;
+      color: #888;
+    }
+
+    /* subtle fade-in */
+    section {
+      animation: fadeIn 0.8s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Bontle Sithole</h1>
+
+  <p>
+    Web Designer • Affiliate Marketing Focus • I build high-converting websites for businesses, creators & personal brands
+  </p>
+
+  <div class="tagline">
+    Based in South Africa | Bee Creative Studio ZA
+  </div>
+
+  <div class="cta">
+    <button class="primary">View Work</button>
+    <button class="secondary">Contact Me</button>
+  </div>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="about">
+    I design clean, modern, and conversion-focused websites that help businesses attract clients and increase sales.
+    My work focuses on strategy, not just design — making sure every website has a purpose and drives results.
+  </div>
+</section>
+
+<section>
+  <h2>Services</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Business Websites</h3>
+      <p>Professional websites designed to build trust and bring in new customers.</p>
+    </div>
+
+    <div class="card">
+      <h3>Landing Pages</h3>
+      <p>High-converting pages for promotions, services, and product launches.</p>
+    </div>
+
+    <div class="card">
+      <h3>Affiliate Pages</h3>
+      <p>Monetised product recommendation pages designed for passive income.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Selected Work</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Glow Beauty Studio</h3>
+      <p>Luxury salon website concept focused on bookings and client attraction.</p>
+    </div>
+
+    <div class="card">
+      <h3>Fit With Lindi</h3>
+      <p>Fitness coaching landing page built for client conversion and sign-ups.</p>
+    </div>
+
+    <div class="card">
+      <h3>SA Glow Up Essentials</h3>
+      <p>Affiliate-based beauty product landing page designed for revenue generation.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="contact">
+    <h2>Let’s Build Something Powerful</h2>
+    <p>Need a website that brings you clients, sales, or leads?</p>
+
+    <p><strong>bcsithole09@gmail.com</strong></p>
+
+    <button>Start a Project</button>
+
+    <p style="margin-top:18px; font-size:12px; color:#999;">
+      Bee Creative Studio ZA
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Bontle Sithole | Web Designer | Bee Creative Studio ZA
+</footer>
+
+</body>
+</html>
